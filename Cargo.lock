@@ -2987,6 +2987,7 @@ dependencies = [
  "hmac 0.12.1",
  "indexmap 2.10.0",
  "libsecp256k1 0.7.2",
+ "num-traits",
  "petgraph",
  "pin-project-lite",
  "pyth-sdk",

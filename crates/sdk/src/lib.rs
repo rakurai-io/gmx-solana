@@ -18,6 +18,9 @@ pub mod market;
 /// Position calculations.
 pub mod position;
 
+/// GMTrade virtual order book pricing (local impact + ticker mid).
+pub mod vob;
+
 /// GLV calculations.
 pub mod glv;
 
